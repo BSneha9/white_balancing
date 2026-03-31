@@ -7,3 +7,6 @@ This project provides a Python function to apply white balancing to images using
 ### Install dependencies:
 
 pip install opencv-python numpy pillow imutils
+
+
+![Alt Text](example.png)
