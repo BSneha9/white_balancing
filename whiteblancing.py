@@ -87,23 +87,3 @@ def Whitebalance(imgname, card_loc):
 
     return img8
 
-
-
-# --------------------------------
-input_folder_path = '/home/sbhansali/test_wb'   ## CHANGE
-output_folder_path = '/home/sbhansali/test_wb_out' ## CHANGE
-
-valid_suffix = ("_dorsal.jpg", "_dorsal.jpeg", "_dorsal.tif", "_dorsal.tiff", "_dorsal.JPG")
-
-card_loc = [0, -1, 0, 1100]   ### For colour card placed on the left margin of the image
-
-# --------------------------------
-
-os.chdir(input_folder_path)
-
-for imgg in os.listdir():
-    name = imgg
-    if name.lower().endswith(valid_suffix): img_w = Whitebalance(imgg)
-        
-    save_name = output_folder_path + "/%s"%(name) ## the full path with name of the output image
-    cv2.imwrite(save_name, img_w)  ## saves the image
