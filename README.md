@@ -18,7 +18,7 @@ white_balancing.ipynb is a jupyter notebook that can run white balancing.
 ## Cite our work
 If you use our script or refer to this work, please cite this repository:
 
-> Bhansali, S. (2026). *white_balancing: White balancing of images using a color card* [Computer software]. GitHub. https://github.com/BSneha9/white_balancing
+> Bhansali, S., Espelnad, M., & Mayer C., (2026). *white_balancing: White balancing of images using a color card* [Computer software]. GitHub. https://github.com/BSneha9/white_balancing
 
 BibTeX:
 
