@@ -18,6 +18,8 @@ white_balancing.ipynb is a jupyter notebook that can run white balancing.
 ## Cite our work
 If you use our script or refer to this work, please cite this repository.
 
+Author: Sneha Bhansali, Dr. Christoph Mayer, Leibniz Institute for the Analysis of Biodiversity Change (LIB), Bonn, Germany
+
 
 ## Question
 In case of questions not answered here or would like to get in touch, please contact! 
